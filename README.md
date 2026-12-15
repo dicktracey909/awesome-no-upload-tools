@@ -58,6 +58,7 @@ Edit, convert, compress, upscale and clean up images.
 - [Image Background Remover](https://bg.addy.ie/) - Remove the background from a photo with Transformers.js. Files are processed locally and never leave your device. Open source.
 - [Real-ESRGAN Web](https://upscale.chino.icu/) - Upscale images with Real-ESRGAN and Real-CUGAN models. Runs in your browser with WebGL or WebGPU; images never leave your device. Open source.
 - [Tesseract.js Demo](https://tesseract.projectnaptha.com/) - Pull text out of an image with the Tesseract OCR engine compiled to WebAssembly. Recognition runs in your browser. Open source.
+- [The Face Report: Face Shape Detector](https://thefacereport.com/tools/face-shape) - Maps 478 MediaPipe facial landmarks on a portrait to classify face shape and measure proportions. Landmark detection runs locally in your browser; photos are not uploaded.
 
 ## Barcodes, QR & Labels
 
