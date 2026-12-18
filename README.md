@@ -157,6 +157,7 @@ Sites with many client-side tools in one place.
 - [IT Tools](https://it-tools.tech/) - Developer utilities: hashes, encoders, converters, UUIDs, JWT and more. A static web app with no backend. Open source.
 - [Online Tools](https://emn178.github.io/online-tools/) - Hash, checksum, encode and encrypt text or local files (SHA, MD5, CRC, Base64, AES). Files are processed in your browser and not uploaded.
 - [Kit subtitle and media tools](https://kit.chcbz.net/collections/media/) - Check SRT timing, convert subtitle encodings and export WebVTT in the browser without uploading input files.
+- [SnapShrink](https://snapshrink-tools.pages.dev) - Compresses, converts, resizes, crops and edits images across 186 browser-only tools, including 300 DPI passport photos and social media image sizes. Processing happens in the browser and the PWA works offline.
 
 ## How to check a tool does not upload
 
