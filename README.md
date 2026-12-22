@@ -157,6 +157,7 @@ Sites with many client-side tools in one place.
 - [IT Tools](https://it-tools.tech/) - Developer utilities: hashes, encoders, converters, UUIDs, JWT and more. A static web app with no backend. Open source.
 - [Online Tools](https://emn178.github.io/online-tools/) - Hash, checksum, encode and encrypt text or local files (SHA, MD5, CRC, Base64, AES). Files are processed in your browser and not uploaded.
 - [Kit subtitle and media tools](https://kit.chcbz.net/collections/media/) - Check SRT timing, convert subtitle encodings and export WebVTT in the browser without uploading input files.
+-  [FreeWebApp](https://freewebapp.pages.dev/) - Free browser PDF and image tools that run locally, no signup or upload.
 
 ## How to check a tool does not upload
 
